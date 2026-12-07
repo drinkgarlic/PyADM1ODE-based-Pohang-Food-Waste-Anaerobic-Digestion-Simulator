@@ -1,5 +1,7 @@
 # PyADM1ODE-based Pohang Food Waste Anaerobic Digestion Simulator
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/drinkgarlic/PyADM1ODE-based-Pohang-Food-Waste-Anaerobic-Digestion-Simulator/blob/main/pohang_adm1_colab.ipynb)
+
 This project models and simulates the anaerobic digestion process of food waste in Pohang City using the PyADM1ODE solver. 
 
 The `pohang_adm1_colab_v6_en.py` code included in this repository is the **English edition** of the v6 logic. It retains identical simulation logic but all comments, messages, and labels have been translated to English for broader accessibility.
@@ -26,10 +28,16 @@ The project folder structure is organized as follows:
     ├── ADM1_timeseries.csv              # Simulation results
     ├── LICENSE                          # Initial commit
     ├── README.md                        # Update README.md
+    ├── pohang_adm1_colab.ipynb          # Colab notebook that runs the script
     ├── pohang_adm1_colab_v6_en.py       # src
     └── pohang_fw_yaml_monthly.xlsx      # feed composition
 
 ## Getting Started
+
+### Quick start: Colab notebook
+Click the **Open In Colab** badge at the top of this page. The notebook (`pohang_adm1_colab.ipynb`) clones this repository, puts the Excel file in place, fetches PyADM1ODE release `v0.6.1` and runs the script; you only grant access to your Google Drive and choose `RUN_MODE`. A full run with that release reproduces `ADM1_timeseries.csv`; later PyADM1ODE releases carry a revised model and give different numbers.
+
+The steps below describe the manual route. For it, the script expects `PyADM1ODE-master.zip` in the root of your Google Drive.
 
 ### 1. Environment Setup
 This code is highly recommended to be run in a Google Colab environment.
